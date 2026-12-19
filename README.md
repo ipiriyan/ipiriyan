@@ -25,3 +25,4 @@ Developer Tools:               Git · uv
 
 #### Let's connect!
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://linkedin.com/in/ipiriyan2002)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e4d36?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ipiriyan.github.io)
